@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe9e2"/><stop offset="1" stop-color="#f2f6f5"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="520" cy="80" r="38" fill="#fbf4dc"/>
+  <!-- kalvos -->
+  <path d="M0 250 Q120 200 260 236 T640 220 V360 H0Z" fill="#a9d3c6"/>
+  <!-- pilis: apvalus bokštas su raudonu stogu -->
+  <rect x="150" y="150" width="70" height="100" fill="#c97b5a"/>
+  <path d="M140 152 L185 100 L230 152Z" fill="#8f3e2a"/>
+  <rect x="175" y="180" width="18" height="26" rx="9" fill="#5a2a1e"/>
+  <rect x="220" y="190" width="110" height="60" fill="#d39073"/>
+  <path d="M220 190h110v-10h-10v-8h-12v8h-10v-8h-12v8h-10v-8h-12v8h-10v-8h-12v8h-10z" fill="#d39073"/>
+  <!-- miestas -->
+  <rect x="380" y="170" width="40" height="80" fill="#14454a" opacity=".85"/>
+  <path d="M376 172 L400 120 L424 172Z" fill="#14454a" opacity=".85"/>
+  <rect x="430" y="200" width="60" height="50" fill="#23806f" opacity=".8"/>
+  <rect x="500" y="185" width="50" height="65" fill="#14454a" opacity=".7"/>
+  <!-- upė ir tiltas -->
+  <rect x="0" y="262" width="640" height="98" fill="#5fa9a0"/>
+  <path d="M0 262 H640" stroke="#14454a" stroke-width="8"/>
+  <path d="M40 262 q60 -50 120 0 q60 -50 120 0 q60 -50 120 0 q60 -50 120 0 q60 -50 120 0" fill="none" stroke="#14454a" stroke-width="8"/>
+  <path d="M30 300 h80 M180 320 h120 M380 296 h90 M520 318 h80" stroke="#cfe9e2" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</svg>

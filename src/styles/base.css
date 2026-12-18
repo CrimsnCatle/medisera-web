@@ -1,0 +1,52 @@
+/* Bazinis stilius: šriftas, tekstas, nuorodos, formų elementai */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { line-height: 1.15; margin: 0 0 var(--space-4); letter-spacing: -0.015em; }
+h1 { font-size: var(--step-3); font-weight: 750; }
+h2 { font-size: var(--step-2); font-weight: 700; }
+h3 { font-size: var(--step-1); font-weight: 650; }
+p { margin: 0 0 var(--space-4); }
+
+a { color: var(--accent-strong); text-underline-offset: 3px; }
+a:hover { color: var(--brand); }
+
+img { max-width: 100%; height: auto; display: block; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+input, select, textarea, button { font: inherit; color: inherit; }
+
+input:not([type='radio']):not([type='range']), select, textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+input:not([type='radio']):not([type='range']):focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+textarea { resize: vertical; min-height: 4.5rem; }
+select { cursor: pointer; }
+input[type='range'] { accent-color: var(--accent); }
+input[type='radio'] { accent-color: var(--accent); }
+
+code { background: var(--accent-soft); padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.92em; }
+
+.muted { color: var(--muted); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -1,0 +1,77 @@
+/* Prisitaikymas prie ekrano dydžio (media queries). Lūžio taškai:
+   960px – planšetė, 860px – meniu virsta „hamburgeriu“, 560px – telefonas. */
+
+@media (max-width: 960px) {
+  .clinic-grid { grid-template-columns: repeat(2, 1fr); }
+  .stat-grid { grid-template-columns: repeat(2, 1fr); }
+  .two-col { grid-template-columns: 1fr; }
+  .ticket-list { grid-template-columns: 1fr; }
+}
+
+/* Pagrindinis lūžio taškas: navigacija paslepiama po „hamburger“ mygtuku */
+@media (max-width: 860px) {
+  .site-header__inner { justify-content: space-between; }
+  .hamburger {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    cursor: pointer;
+  }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1);
+    padding: var(--space-3) 1.25rem var(--space-5);
+    background: var(--brand);
+    box-shadow: 0 16px 30px -12px rgba(0, 0, 0, 0.4);
+  }
+  .nav--open { display: flex; animation: menu-down 0.2s var(--ease); }
+  .nav__link { padding: 0.75rem 0.9rem; }
+  .nav__account {
+    margin: var(--space-2) 0 0;
+    padding-top: var(--space-3);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .user-chip { justify-content: flex-start; border-radius: var(--radius-sm); padding: 0.6rem 0.9rem; }
+  .user-chip small { margin-left: auto; }
+
+  .hero { grid-template-columns: 1fr; padding-top: var(--space-6); }
+  .hero__art { max-width: 520px; }
+  .clinic-hero { grid-template-columns: 1fr; }
+  .site-footer__inner { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+  .page { padding-top: var(--space-5); }
+  .clinic-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .filters > * { flex: 1 1 100%; }
+  .filters select { width: 100%; }
+  .service { flex-direction: column; }
+  .service__side { flex-direction: row; align-items: center; flex-wrap: wrap; }
+  .ticket { --stub: 5.5rem; --notch: 9px; }
+  .ticket__day { font-size: 2.3rem; }
+  .ticket__main { padding: var(--space-4); }
+  .ticket__top { flex-direction: column; }
+  .modal__body { padding: var(--space-4) var(--space-4) var(--space-5); }
+  .auth-card { padding: var(--space-5); }
+  .tabs { border-radius: var(--radius); }
+
+  /* Lentelė virsta kortelėmis: kiekviena eilutė – blokas su lauko pavadinimais */
+  .table--responsive thead { display: none; }
+  .table--responsive tr { display: grid; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--line); }
+  .table--responsive td { border: 0; padding: 0.15rem 0 !important; text-align: left !important; }
+  .table--responsive td[data-label]::before { content: attr(data-label) ': '; color: var(--muted); font-size: 0.85rem; }
+}

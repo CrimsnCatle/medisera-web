@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcefe9"/><stop offset="1" stop-color="#f7f3e3"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="540" cy="96" r="40" fill="#fbf4dc"/>
+  <!-- švyturys -->
+  <rect x="70" y="120" width="34" height="140" fill="#fbf4dc"/>
+  <rect x="70" y="150" width="34" height="20" fill="#c24130"/><rect x="70" y="200" width="34" height="20" fill="#c24130"/>
+  <rect x="64" y="104" width="46" height="18" fill="#14454a"/><path d="M68 104 L87 84 L106 104Z" fill="#14454a"/>
+  <!-- burlaivis -->
+  <g transform="translate(230 70)">
+    <line x1="80" y1="0" x2="80" y2="190" stroke="#14454a" stroke-width="5"/>
+    <line x1="190" y1="20" x2="190" y2="190" stroke="#14454a" stroke-width="5"/>
+    <line x1="280" y1="50" x2="280" y2="190" stroke="#14454a" stroke-width="5"/>
+    <path d="M86 16 Q140 60 86 110Z" fill="#fbf4dc"/><path d="M86 118 Q150 150 86 182Z" fill="#fbf4dc"/>
+    <path d="M196 36 Q250 76 196 120Z" fill="#fbf4dc"/><path d="M196 128 Q256 158 196 184Z" fill="#fbf4dc"/>
+    <path d="M286 64 Q330 100 286 140Z" fill="#fbf4dc"/>
+    <path d="M0 190 H340 L310 240 H40Z" fill="#14454a"/>
+    <rect x="60" y="204" width="230" height="6" fill="#23806f"/>
+  </g>
+  <!-- jūra -->
+  <rect x="0" y="292" width="640" height="68" fill="#5fa9a0"/>
+  <path d="M0 292 q20 -10 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V300 H0Z" fill="#5fa9a0"/>
+  <path d="M40 318 h70 M200 332 h110 M400 316 h90 M540 334 h70" stroke="#dcefe9" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</svg>

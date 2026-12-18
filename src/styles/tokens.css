@@ -1,0 +1,51 @@
+/* Dizaino žetonai: vientisa spalvų paletė, šriftas, tarpai. Visi kiti failai naudoja tik šiuos kintamuosius. */
+:root {
+  /* Spalvos */
+  --brand: #14454a;        /* tamsi eglių žalia – antraštė, poraštė */
+  --brand-ink: #0f3236;
+  --accent: #23806f;       /* pagrindiniai mygtukai, nuorodos */
+  --accent-strong: #1a6658;
+  --accent-soft: #dcefe9;
+  --ink: #17282c;          /* tekstas */
+  --muted: #5b6d70;
+  --paper: #f2f6f5;        /* puslapio fonas */
+  --surface: #ffffff;      /* kortelės */
+  --line: #d6e1de;
+  --ticket: #fbf4dc;       /* talono popierius */
+  --ticket-edge: #e9dcb0;
+  --pending: #b7791f;
+  --pending-soft: #fcefd5;
+  --completed: #23806f;
+  --completed-soft: #dcefe9;
+  --cancelled: #7c8b8e;
+  --cancelled-soft: #e8edec;
+  --danger: #b93a25;
+  --danger-soft: #fbe4df;
+
+  /* Šriftas: Onest (nestandartinis, įtrauktas per @fontsource-variable/onest, žr. main.jsx) */
+  --font: 'Onest Variable', 'Segoe UI', system-ui, sans-serif;
+
+  /* Tipografijos skalė (1.25 santykis) */
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.5625rem;
+  --step-3: clamp(1.75rem, 1.3rem + 1.6vw, 2.4rem);
+  --step-4: clamp(2.2rem, 1.5rem + 3vw, 3.6rem);
+
+  /* Tarpai, kampai, šešėliai */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --shadow: 0 1px 2px rgba(20, 69, 74, 0.08), 0 6px 18px -8px rgba(20, 69, 74, 0.25);
+  --shadow-lg: 0 24px 60px -20px rgba(15, 50, 54, 0.45);
+  --container: 1180px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

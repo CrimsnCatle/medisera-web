@@ -1,0 +1,70 @@
+/* Animacijos (CSS @keyframes ir transition). Visos išjungiamos, jei naudotojas
+   operacinėje sistemoje pasirinko „mažinti judesį“ (prefers-reduced-motion). */
+
+/* 1. Duomenų krovimas: pilki blokai mirguliuoja, kol laukiama atsakymo iš API */
+@keyframes shimmer {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+.skeleton { animation: shimmer 1.3s linear infinite; }
+
+/* 2. Pradžios puslapio įvadas: antraštė išryškėja, talonas „įslysta“ iš dešinės */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes slip-in {
+  from { opacity: 0; transform: translateX(40px) rotate(4deg); }
+  to { opacity: 1; transform: none; }
+}
+.hero__text { animation: rise 0.6s var(--ease) both; }
+.hero__art img { animation: slip-in 0.8s var(--ease) 0.15s both; }
+
+/* 3. Užvedus pelę: klinikos kortelė pakyla, paveikslėlis šiek tiek priartėja */
+.clinic-card { transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease), border-color 0.25s; }
+.clinic-card__img { transition: transform 0.5s var(--ease); }
+.clinic-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.clinic-card:hover .clinic-card__img { transform: scale(1.04); }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+
+/* 4. Modalinis langas atsiveria iš apačios, fonas palaipsniui patamsėja */
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(18px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.modal[open] { animation: dialog-in 0.25s var(--ease); }
+.modal[open]::backdrop { animation: backdrop-in 0.25s ease; }
+
+/* 5. Pranešimas (toast) įslysta iš dešinės */
+@keyframes toast-in {
+  from { opacity: 0; transform: translateX(110%); }
+  to { opacity: 1; transform: none; }
+}
+.toast { animation: toast-in 0.35s var(--ease); }
+
+/* 6. Užregistravus vizitą ant talono „uždedamas antspaudas“ */
+@keyframes stamp {
+  0% { opacity: 0; transform: scale(2.4); }
+  60% { opacity: 1; transform: scale(0.92); }
+  100% { opacity: 0.9; transform: scale(1); }
+}
+.ticket__stamp { animation: stamp 0.45s cubic-bezier(0.3, 1.4, 0.5, 1) 0.35s both; }
+
+/* 7. Mobilusis meniu išsiskleidžia (žr. responsive.css) */
+@keyframes menu-down {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

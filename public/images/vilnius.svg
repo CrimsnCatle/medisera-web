@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6e9f0"/><stop offset="1" stop-color="#f2f6f5"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <circle cx="110" cy="84" r="34" fill="#fbf4dc"/>
+  <!-- kalnas su bokštu -->
+  <path d="M120 360 C170 200 300 170 360 190 C430 210 480 300 520 360Z" fill="#7dbba9"/>
+  <path d="M150 360 C200 240 290 215 345 228 C400 242 440 310 470 360Z" fill="#5fa58f"/>
+  <rect x="290" y="110" width="66" height="96" fill="#b9684b"/>
+  <path d="M286 112h74v-12h-10v-8h-12v8h-8v-8h-12v8h-8v-8h-12v8h-12z" fill="#b9684b"/>
+  <rect x="306" y="130" width="12" height="18" rx="6" fill="#5a2a1e"/><rect x="328" y="130" width="12" height="18" rx="6" fill="#5a2a1e"/>
+  <rect x="306" y="162" width="12" height="18" rx="6" fill="#5a2a1e"/><rect x="328" y="162" width="12" height="18" rx="6" fill="#5a2a1e"/>
+  <line x1="323" y1="92" x2="323" y2="48" stroke="#14454a" stroke-width="4"/>
+  <rect x="323" y="48" width="38" height="8" fill="#f2b632"/><rect x="323" y="56" width="38" height="8" fill="#23806f"/><rect x="323" y="64" width="38" height="8" fill="#c24130"/>
+  <!-- miestas apačioje -->
+  <rect x="0" y="270" width="640" height="90" fill="#14454a"/>
+  <rect x="30" y="236" width="46" height="34" fill="#14454a"/><rect x="520" y="222" width="54" height="48" fill="#14454a"/>
+  <path d="M560 222 l13 -40 l13 40z" fill="#14454a"/><rect x="590" y="240" width="40" height="30" fill="#14454a"/>
+  <g fill="#fbf4dc" opacity=".8"><rect x="40" y="248" width="8" height="10"/><rect x="58" y="248" width="8" height="10"/><rect x="532" y="236" width="8" height="10"/><rect x="550" y="236" width="8" height="10"/><rect x="600" y="250" width="8" height="10"/></g>
+</svg>
